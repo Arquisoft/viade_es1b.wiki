@@ -8,9 +8,12 @@
 
 # Lista de decisiones
 
-##Para la semana que viene
+## Para el 11/02/2020 
 - Saber qué es un Pod y cómo funciona
 - Adquirir un Pod cada uno 
 - Saber cómo funciona React
 - Investigar Solid
 - Comprender el Markdown y ac42
+- Mirar tecnología de mapas
+
+## Sin fecha
