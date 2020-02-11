@@ -16,9 +16,10 @@ Jorge y Xurde se encargan de realizar la documentación relativa a este apartado
 
 ## Relativo al acta anterior
 Se ha mirado y puesto en común todos los elementos que había que mirar del acta anterior. 
-Y se ha quedado en hacer estos tutoriales para la semana que viene:
-*https://markdown.es/sintaxis-markdown/
-*https://html5hive.org/wp-content/uploads/2018/04/The-Complete-Beginners-Guide-to-React_Dyrr.pdf
+Y se ha quedado en hacer estos tutoriales para la semana que viene
+### Enlaces útiles
+* https://markdown.es/sintaxis-markdown/
+* https://html5hive.org/wp-content/uploads/2018/04/The-Complete-Beginners-Guide-to-React_Dyrr.pdf
 
 
 
