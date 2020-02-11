@@ -12,7 +12,7 @@
 ### 02 Arquitectura
 * Marcial y Xurde se encargan de realizar la documentación relativa a este apartado.
 ### 03 Contexto
-Jorge y Xurde se encargan de realizar la documentación relativa a este apartado.
+* Jorge y Xurde se encargan de realizar la documentación relativa a este apartado.
 
 ## Relativo al acta anterior
 Se ha mirado y puesto en común todos los elementos que había que mirar del acta anterior. 
