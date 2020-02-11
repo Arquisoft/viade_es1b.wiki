@@ -20,6 +20,7 @@ Y se ha quedado en hacer estos tutoriales para la semana que viene
 ### Enlaces útiles
 * https://markdown.es/sintaxis-markdown/
 * https://html5hive.org/wp-content/uploads/2018/04/The-Complete-Beginners-Guide-to-React_Dyrr.pdf
+* https://solid.inrupt.com/docs/getting-started
 
 
 
