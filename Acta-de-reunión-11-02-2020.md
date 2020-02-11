@@ -6,11 +6,11 @@
 * Alberto Verdejo Rodríguez
 
 ## Divisiones en grupos
-*Nos hemos dividido en grupos para realizar las primeras iteraciones de la documentación.
+* Nos hemos dividido en grupos para realizar las primeras iteraciones de la documentación.
 ### 01 Introducción y metas
-*Alberto y Mario se encargan de realizar la documentación relativa a este apartado.
+* Alberto y Mario se encargan de realizar la documentación relativa a este apartado.
 ### 02 Arquitectura
-*Marcial y Xurde se encargan de realizar la documentación relativa a este apartado.
+* Marcial y Xurde se encargan de realizar la documentación relativa a este apartado.
 ### 03 Contexto
 Jorge y Xurde se encargan de realizar la documentación relativa a este apartado.
 
