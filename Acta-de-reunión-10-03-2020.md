@@ -5,10 +5,10 @@
 * Alberto Verdejo Rodríguez
 
 ## Tareas iniciales para el 10/03/2020 (Pueden surgir más obviamente, o realizarse cambios)
-Relativas al FrontEnd
+#Relativas al FrontEnd
 *Cargar rutas en pantalla será realizada por Jorge.
 *Mostrar rutas en el mapa será realizada por Mario.
-Relativas al BackEnd
+#Relativas al BackEnd
 *Cargar rutas al Pod será realizada por Xurde.
 *Que cliclar las rutas en el mapa del navBar cargue las rutas en el Pod será realizado por Verdejo.
 
